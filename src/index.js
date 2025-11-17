@@ -40,7 +40,7 @@ client.on("guildMemberAdd", async (member) => {
   fs.writeFileSync(seenMembersPath, JSON.stringify(seenMembersPerServer, null, 2));
 
   // Your Discord ID
-  const myId = "1103917590046314616";
+  const myId = "1224149310099161221";
 
   try {
     const me = await client.users.fetch(myId);
